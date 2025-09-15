@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    tools:ignore="MissingConstraints">
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/gridContacts"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:columnCount="3"
+        app:rowCount="8"
+        app:useDefaultMargins="true"
+        app:alignmentMode="alignMargins"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/registro"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn1"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/mama" />
+
+        <ImageButton
+            android:id="@+id/btn2"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/papa" />
+
+        <ImageButton
+            android:id="@+id/btn3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/amor"/>
+
+        <TextView
+            android:text="Mamá"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Papá"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Amor"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+        <ImageButton
+            android:id="@+id/btn4"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/ambulancia"/>
+
+        <ImageButton
+            android:id="@+id/btn5"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/defensa"/>
+
+        <ImageButton
+            android:id="@+id/btn6"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/policia"/>
+
+        <TextView
+            android:text="Ambulancia"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Defensa Civil"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Policia\nNacional"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="45dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <ImageButton
+            android:id="@+id/btn7"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/bomberos"/>
+
+        <ImageButton
+            android:id="@+id/btn8"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/emergencias"/>
+
+        <ImageButton
+            android:id="@+id/btn9"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/mds"/>
+
+        <TextView
+            android:text="Bomberos"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Emergencias"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Ministerio de\nSalud"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <ImageButton
+            android:id="@+id/btn10"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/cruzroja"/>
+
+        <ImageButton
+            android:id="@+id/btn11"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/icbf"/>
+
+        <ImageButton
+            android:id="@+id/btn12"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            android:scaleType="fitXY"
+            android:background="#00000000"
+            android:src="@drawable/apoyoalamujer"/>
+
+        <TextView
+            android:text="Cruz Roja"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="ICBF"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+
+        <TextView
+            android:text="Apoyo a la\nMujer"
+            android:textSize="18sp"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            app:layout_columnWeight="1"
+            android:gravity="center"/>
+    </androidx.gridlayout.widget.GridLayout>
+
+    <LinearLayout
+        android:id="@+id/registro"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageButton
+            android:id="@+id/btnRegistro"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="#00000000"
+            android:scaleType="fitCenter"
+            android:contentDescription="Historial"
+            android:src="@drawable/historial" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
